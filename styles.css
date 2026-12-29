@@ -88,13 +88,8 @@ footer a {color:white}
   footer {flex-wrap:wrap}
 }
 [hidden] {display:none}
-.bio,.rating,.controls {display:flex;align-items:center;gap:20px;flex-wrap:wrap}
-.bio,.controls {justify-content:space-between}
-.bio>div {flex:1 1 340px}
-.career {padding:30px;background:var(--ink);color:white;border-radius:24px}
-.career h3 {color:white;margin:5px 0}
-.career small {color:#ffceaa}
-.career div+div {border-top:1px solid #ffffff50;padding-top:20px;margin-top:20px}
+.rating,.controls {display:flex;align-items:center;gap:20px;flex-wrap:wrap}
+.controls {justify-content:space-between}
 summary {cursor:pointer;color:var(--teal);font-weight:600;padding:12px 0}
 #portfolio details,.rating {margin-top:28px}
 .rating {border-bottom:1px solid var(--line);padding-bottom:20px}
@@ -108,5 +103,33 @@ summary {cursor:pointer;color:var(--teal);font-weight:600;padding:12px 0}
 .reel article>p {min-height:4.8em}
 .reel summary {border-top:1px solid var(--line)}
 @media(max-width:960px){.reel article {flex-basis:calc(50% - 9px)}}
-@media(max-width:620px){.reel article {flex-basis:100%}.career {padding:22px}}
+@media(max-width:620px){.reel article {flex-basis:100%}}
 
+
+/* Doctor profile */
+.doctor {position:relative;display:grid;grid-template-columns:34% 1fr;gap:32px 4%;padding:44px 4% 36px 78px;border-radius:24px;border-top:2px solid var(--teal);background:linear-gradient(60deg,#cde7df,#faf9f5 55%)}
+.doctor figure {margin:0;align-self:center;overflow:hidden;border-radius:14px;box-shadow:0 10px 30px #123f4015}
+.portrait {width:100%;object-fit:cover;object-position:center top;aspect-ratio:4/5;background:#fff;display:grid;place-items:center;align-content:center;gap:22px}
+#portfolio .portrait img {width:52%}
+.doctor figcaption {text-align:center;background:var(--ink);color:white;font-weight:600;padding:13px}
+.story {align-self:center}
+.tag {display:inline-block;background:#d9eee7;color:#125750;text-transform:uppercase;font-size:.8rem;font-weight:bold;letter-spacing:1px;padding:7px 12px;border-radius:6px}
+.story h2 {font-size:clamp(2rem,3.2vw,2.9rem);margin:16px 0}
+.story p {line-height:1.75}
+.story .btn {margin-top:6px}
+.quick {position:absolute;left:18px;top:0;display:grid;justify-items:center;gap:8px}
+.quick:before {content:"";height:44px;width:2px;background:var(--teal)}
+.quick a {display:grid;place-items:center;width:42px;height:42px;background:var(--teal);color:white;border-radius:50%;font:bold 21px Arial;text-decoration:none}
+.quick a:hover {background:var(--ink)}
+.facts {list-style:none;margin:0;grid-column:1/-1;display:grid;grid-template-columns:repeat(3,1fr);gap:16px;padding:22px 0 0;border-top:1px dashed var(--teal)}
+.facts li {display:flex;gap:14px;align-items:center;background:white;padding:18px;border-radius:12px;box-shadow:0 5px 16px #123f4010;font-size:.92rem}
+.facts strong {display:block;color:var(--ink);font-size:1.12rem}
+.facts svg {flex:none;color:var(--teal);background:var(--mint);width:44px;height:44px;padding:10px;border-radius:50%}
+@media(max-width:900px){
+  .doctor {grid-template-columns:1fr;padding:24px;gap:20px}
+  .doctor figure {width:min(100%,300px);justify-self:center}
+  .quick {position:static;display:flex;justify-content:center;grid-row:2}
+  .quick:before {display:none}
+  .facts {grid-template-columns:1fr;gap:10px}
+  .facts li {padding:12px}
+}
